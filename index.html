@@ -1,8 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
+    
 <head>
     <!DOCTYPE html>
-
+  <link rel="stylesheet" href="style.css">
     <meta charset="UTF-8">
 </head>
 <body>
@@ -10,17 +11,31 @@
         LWINK!
     </header>
     <h1>Hello boy!</h1>
-    <title>Calcul 10 + 10</title>
-    <h1>Calcul 10 + 10</h1>
-    <button onclick="calcul()">Combien font </button>
+  
+    <h1>Titre</h1>
+   
     <p id="resultat"></p>
 
+<button id="colorBtn">Changer de couleur</button>
+
+<script>
+  const btn = document.getElementById("colorBtn");
+
+  btn.addEventListener("click", function() {
+    btn.style.backgroundColor = "red";
+    btn.style.color = "white";
+  });
+</script>
     <script>
         function calcul() {
             const resultat = 10 + 10;
             document.getElementById("resultat").textContent = resultat;
         }
     </script>
+    
+    <footer>
+    Copyright
+</footer>
 
 </body>
 </html>
